@@ -20,9 +20,13 @@ const experiences: Experience[] = [
     position: "Software Engineering Intern",
     company: "Shopify",
     startDate: "2026-09",
-    endDate: "Present",
-    description: "",
+    endDate: "2026-12",
+    description: "Built app and theme tooling for third-party developers and the merchants they serve.",
     details: [
+      "Built the flow that allowed theme and app coupling for third-party developers, allowing for more complex store designs and functions: 26% of the catalog adopted and 1200 merchant installs within the first month.",
+      "Added server infrastructure to distinguish app installs with 450 events and 1.14M sessions cleaned per week.",
+      "Improved app processing by adding bulk processing, direct linking, and structured reasons for 5k monthly audits.",
+      "Added the shopEmail field to the developer API allowing developers to reach the merchants behind their sales."
     ],
     tech: []
   },
