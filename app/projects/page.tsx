@@ -11,10 +11,9 @@ const projects = [
     details: [
       "Built a full-stack course planning platform with an interactive graph (D3.js) of 3,000+ course dependencies",
       "Designed a type-safe tRPC API and normalized PostgreSQL schema with migrations and fuzzy search (Fuse.js)",
-      "Deployed the web app with a fully integrated CI/CD pipeline, garning 4k users in the first day",
+      "Deployed the web app with a fully integrated CI/CD pipeline, garnering 4k users in the first day",
     ],
     tech: ["Next.js", "TypeScript", "PostgreSQL", "Auth0", "tRPC", "D3.js", "Fuse.js"],
-    date: "May 2025 - Oct 2025",
     links: {
       github: "https://github.com/will2dai4/UWPlanit",
       demo: "https://uwplanit.com",
@@ -29,7 +28,6 @@ const projects = [
       "Deployed a containerized microservice architecture using Docker, Nginx, and Cloudflare with SSL",
     ],
     tech: ["TypeScript", "Node.js", "Express", "PostgreSQL", "Docker", "Drizzle ORM", "Nginx", "Cloudflare"],
-    date: "Sep 2025 - Oct 2025",
     links: {
       github: "https://github.com/al-dente-ai/al-dente",
       demo: "https://al-dente.site",
@@ -44,7 +42,6 @@ const projects = [
       "Created an app designed to increase engagement in student education, particularly for short-attention-span learners",
     ],
     tech: ["Godot", "Python"],
-    date: "Aug 2024",
     links: {
       github: "https://github.com/will2dai4/Molecuwar",
       demo: null,
@@ -59,7 +56,6 @@ const projects = [
       "Created a fully functional server with real-time player-to-environment and player-to-player interactions",
     ],
     tech: ["Java", "Networking", "Multi-threading"],
-    date: "Dec 2022 - Jan 2023",
     links: {
       github: "https://github.com/will2dai4/RaiderStrike-Server",
       demo: null,
@@ -89,10 +85,7 @@ export default function ProjectsPage() {
             {projects.map((project, index) => (
               <div key={index} className="space-y-3 border-l-2 border-terminal-green pl-4 py-2">
                 <div className="space-y-1">
-                  <div className="flex items-baseline justify-between gap-4">
-                    <h2 className="text-xl font-bold text-foreground">{project.name}</h2>
-                    <span className="text-xs text-muted-foreground whitespace-nowrap">{project.date}</span>
-                  </div>
+                  <h2 className="text-xl font-bold text-foreground">{project.name}</h2>
                   <p className="text-muted-foreground">{project.description}</p>
                 </div>
 
