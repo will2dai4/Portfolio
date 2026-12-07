@@ -40,12 +40,6 @@ const courses: Course[] = [
     description: "Empirical studies, statistical models, estimation, hypothesis testing, and regression.",
     term: "2B"
   },
-  {
-    code: "AMATH 250",
-    name: "Intro Differential Equations",
-    description: "Differential equations, dimensional analysis, Laplace transforms, and series solutions.",
-    term: "2B"
-  },
   // Fall 2025 - 2A
   {
     code: "CS 245E",
