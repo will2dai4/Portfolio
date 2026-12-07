@@ -66,7 +66,7 @@ export default function Home() {
                 <h2 className="text-lg text-primary">$ cat links</h2>
                 <div className="flex flex-wrap gap-4 pl-4">
                   <Link
-                    href="https://drive.google.com/file/d/1KZaKkeq6mtF_Tp4oZ4jDHLOm1auuwWJx/view?usp=sharing"
+                    href="https://drive.google.com/file/d/1Piei6fKkrdKwlXQ2aOTN7o4MqR6P8aMS/view?usp=sharing"
                     target="_blank"
                     className="inline-block w-7 h-7 text-terminal-green hover:text-primary transition-colors"
                     aria-label="Resume"
